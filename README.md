@@ -67,8 +67,8 @@ El repositorio está organizado en tres carpetas principales, que reúnen los pr
 | Carpeta | Contenido |
 |---|---|
 | 📂 [scripts/](./scripts/) | Scripts desarrollados en Python y R para la limpieza, exploración, integración y procesamiento de datos, cálculo de indicadores y generación de resultados. |
-| 📂 [mapas/](./mapas/) | Mapas temáticos que representan la variabilidad temporal y espacial de la cobertura boscosa y los procesos de transformación del territorio. |
-| 📂 [informe/](./informe/) | Informe en PDF con los principales resultados, indicadores, gráficos, mapas y conclusiones del análisis. |
+| 📂 [mapas/](./Mapas/) | Mapas temáticos que representan la variabilidad temporal y espacial de la cobertura boscosa y los procesos de transformación del territorio. |
+| 📂 [informe/](./Informe/) | Informe en PDF con los principales resultados, indicadores, gráficos, mapas y conclusiones del análisis. |
 
 
 ## 5. Herramientas y tecnologías

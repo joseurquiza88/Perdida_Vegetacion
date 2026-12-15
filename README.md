@@ -70,7 +70,6 @@ El repositorio está organizado en tres carpetas principales, que reúnen los pr
 | 📂 [mapas/](./mapas/) | Mapas temáticos que representan la variabilidad temporal y espacial de la cobertura boscosa y los procesos de transformación del territorio. |
 | 📂 [informe/](./informe/) | Informe en PDF con los principales resultados, indicadores, gráficos, mapas y conclusiones del análisis. |
 
-**[Consultar el informe completo de resultados (PDF)](./informe/Informe_resultados.pdf)**
 
 ## 5. Herramientas y tecnologías
 

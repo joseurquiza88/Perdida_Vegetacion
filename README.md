@@ -12,7 +12,7 @@ La transformación de los ecosistemas naturales plantea la necesidad de comprend
 
 En el Chaco Seco cordobés, el análisis de la pérdida de bosque nativo requiere considerar no solamente la variación de la superficie forestal a lo largo del tiempo, sino también las transiciones hacia otras coberturas y las diferencias entre departamentos.
 
-A partir de esta problemática, se desarrolló un análisis de datos geoespaciales para estudiar la evolución del bosque nativo durante 24 años.
+A partir de esta problemática, se desarrolló un análisis de datos geoespaciales para estudiar la evolución del bosque nativo durante el período 2000–2024.
 
 ## 2. Objetivo del análisis
 
@@ -28,43 +28,60 @@ A partir de esta problemática, se desarrolló un análisis de datos geoespacial
 Se desarrolló un flujo de análisis de datos que comprende las siguientes etapas:
 
 **1. Obtención e integración de datos**
+
 - Descarga de información histórica de cobertura y uso del suelo de MapBiomas Argentina.
 - Delimitación del área de estudio correspondiente al Chaco Seco en la provincia de Córdoba.
 - Organización de la información para su comparación temporal y espacial.
 
 **2. Procesamiento y transformación**
+
 - Procesamiento y estructuración de los datos mediante Python y R.
 - Clasificación y agrupación de categorías de cobertura.
 - Cálculo de superficies por año y categoría.
 - Identificación de transiciones entre bosque nativo y otras coberturas.
 
 **3. Análisis temporal**
+
 - Cálculo de pérdidas anuales y acumuladas.
 - Evaluación de la permanencia y transformación de la cobertura boscosa.
 - Identificación de períodos con diferentes intensidades de conversión.
 - Análisis de los destinos de las superficies transformadas.
 
 **4. Análisis espacial y territorial**
+
 - Desagregación de resultados por departamento.
 - Comparación de superficies transformadas en términos absolutos y relativos.
 - Identificación de concentraciones territoriales de conversión hacia usos agrícolas.
 - Elaboración de mapas temáticos en QGIS.
 
 **5. Visualización y comunicación**
+
 - Desarrollo de gráficos comparativos y evolutivos.
 - Construcción de indicadores para resumir los principales cambios.
 - Elaboración de mapas e infografías para comunicar los resultados.
 
-## 4. Herramientas y tecnologías
+## 4. Estructura del repositorio
+
+El repositorio está organizado en tres carpetas principales, que reúnen los procesos de análisis, los productos cartográficos y la comunicación de resultados.
+
+| Carpeta | Contenido |
+|---|---|
+| 📂 [scripts/](./scripts/) | Scripts desarrollados en Python y R para la limpieza, exploración, integración y procesamiento de datos, cálculo de indicadores y generación de resultados. |
+| 📂 [mapas/](./mapas/) | Mapas temáticos que representan la variabilidad temporal y espacial de la cobertura boscosa y los procesos de transformación del territorio. |
+| 📂 [informe/](./informe/) | Informe en PDF con los principales resultados, indicadores, gráficos, mapas y conclusiones del análisis. |
+
+**[Consultar el informe completo de resultados (PDF)](./informe/Informe_resultados.pdf)**
+
+## 5. Herramientas y tecnologías
 
 | Herramienta | Aplicación |
 |---|---|
-| Python | Procesamiento, transformación y análisis de datos |
+| Python | Procesamiento, limpieza, transformación y análisis de datos |
 | R | Análisis estadístico y evaluación de cambios |
 | QGIS | Análisis espacial y elaboración de cartografía |
 | MapBiomas | Fuente de datos de cobertura y uso del suelo |
 
-## 5. Principales resultados
+## 6. Principales resultados
 
 ### Balance estructural del sistema
 
@@ -96,6 +113,7 @@ El análisis identificó una dinámica no lineal, caracterizada por tres fases:
 La conversión de bosque nativo hacia usos agrícolas presentó una concentración territorial en los departamentos del norte provincial.
 
 Se identificaron:
+
 - Picos superiores a 15.000 ha anuales durante 2002–2005.
 - Una desaceleración posterior.
 - Una reactivación reciente en Sobremonte y Cruz del Eje, durante 2023–2024.
@@ -106,27 +124,15 @@ Los resultados muestran que la transformación del bosque nativo no siguió una 
 
 Las transiciones identificadas estuvieron dominadas por usos productivos, principalmente agricultura y coberturas herbáceas, mientras que la expansión urbana tuvo una incidencia estructural marginal.
 
-## 6. Visualizaciones e infografía
+## 7. Infografía
 
-En este apartado se presentan los principales productos gráficos del análisis:
+La siguiente infografía sintetiza los principales indicadores, patrones temporales y resultados espaciales del análisis.
 
-- Balance de cobertura boscosa 2000–2024.
-- Evolución interanual de la permanencia y transformación del bosque.
-- Destinos de las superficies transformadas.
-- Comparación temporal de la conversión hacia usos agrícolas.
-- Distribución departamental de las transformaciones.
-- Mapas de cambios en la cobertura del suelo.
-
-## 7. Fuente de datos
-
-- [MapBiomas Argentina – Plataforma de mapas](https://plataforma.argentina.mapbiomas.org/)
-
-Información histórica de cobertura y uso del suelo utilizada para evaluar los cambios territoriales durante el período de estudio.
+<img width="320" height="350" alt="Dinámica de pérdida de bosque en la ecorregión del Chaco Seco Cordobés" src="https://github.com/user-attachments/assets/c9d74dea-777c-42e3-9403-e7216a87952b" />
 
 ---
 
+**Período de análisis:** 2000–2024
 
-## Infografía
-
-<img width="320" height="350" alt="Dinámica de pérdida de bosque en la ecorregión del Chaco Seco Cordobés" src="https://github.com/user-attachments/assets/c9d74dea-777c-42e3-9403-e7216a87952b" />
+**Fuente de datos:** [MapBiomas Argentina](https://plataforma.argentina.mapbiomas.org/)
 
